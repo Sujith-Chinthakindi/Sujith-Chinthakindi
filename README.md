@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Sujith 👋
 
-<!--
-**Sujith-Chinthakindi/Sujith-Chinthakindi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in building AI-powered products and solving real-world problems.
 
-Here are some ideas to get you started:
+### About Me
+- Exploring AI engineering and backend systems.
+- Learning by building practical projects.
+- Interested in product development and open source.
+- Focused on becoming a better engineer through consistent practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+- AI Engineering
+- Backend Development
+- Full-Stack Product Development
+- System Design
+- Open Source
+
+### Current Focus
+Building a strong foundation in software engineering and gradually developing practical AI-powered applications.
+
+---
+
+*Always learning. Always building.*
